@@ -68,19 +68,24 @@ const Resume = () => {
                             )}
                         </div>
 
-                        {/* Download button - disabled until link provided */}
-                        <div
-                            className="group inline-flex items-center gap-3 px-8 py-3.5 rounded-xl font-semibold text-sm relative overflow-hidden opacity-50"
+                        {/* Download button */}
+                        <a
+                            href="https://drive.google.com/file/d/1q3qXwwBI_KMFZSAKmrfXX1b9nMvZ7NZ4/view?usp=sharing"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="group inline-flex items-center gap-3 px-8 py-3.5 rounded-xl font-semibold text-sm transition-all duration-300 relative overflow-hidden"
+                            data-cursor-hover
                         >
-                            <div className="absolute inset-0 bg-white/5" />
-                            <FiDownload className="relative text-white/40" />
-                            <span className="relative text-white/40 font-bold">
+                            <div className="absolute inset-0 bg-gradient-to-r from-electric to-blue-500 opacity-100 group-hover:opacity-90 transition-opacity" />
+                            <div className="absolute inset-0 bg-gradient-to-r from-electric to-blue-500 opacity-0 group-hover:opacity-100 blur-xl transition-opacity" />
+                            <FiDownload className="relative text-dark" />
+                            <span className="relative text-dark font-bold">
                                 Download Resume
                             </span>
-                        </div>
+                        </a>
 
-                        <p className="text-energy/60 text-xs mt-4 font-mono">
-                            Link coming soon
+                        <p className="text-white/20 text-xs mt-4 font-mono">
+                            PDF • Updated 2025
                         </p>
                     </div>
                 </motion.div>

@@ -128,12 +128,15 @@ const Hero = () => {
                             <div className="absolute inset-0 bg-gradient-to-r from-electric to-blue-500 opacity-0 group-hover:opacity-100 blur-xl transition-opacity" />
                             <span className="relative text-dark font-bold">View Projects</span>
                         </a>
-                        <span
-                            className="px-7 py-3 rounded-lg font-semibold text-sm border border-white/10 text-white/30"
-                            title="Resume link coming soon"
+                        <a
+                            href="https://drive.google.com/file/d/1q3qXwwBI_KMFZSAKmrfXX1b9nMvZ7NZ4/view?usp=sharing"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="px-7 py-3 rounded-lg font-semibold text-sm border border-electric/30 text-electric hover:bg-electric/10 hover:border-electric/60 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,212,255,0.2)]"
+                            data-cursor-hover
                         >
-                            Resume — Coming Soon
-                        </span>
+                            Download Resume
+                        </a>
                     </motion.div>
                 </motion.div>
 
