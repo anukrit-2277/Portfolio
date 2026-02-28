@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0b0f1a"/>
+      <stop offset="100%" style="stop-color:#141c30"/>
+    </linearGradient>
+    <linearGradient id="text" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff"/>
+      <stop offset="100%" style="stop-color:#ff6b35"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#00d4ff" stroke-width="1.5" opacity="0.3"/>
+  <text x="32" y="40" text-anchor="middle" font-family="monospace" font-weight="800" font-size="26" fill="url(#text)" filter="url(#glow)">AP</text>
+  <text x="10" y="42" font-family="monospace" font-size="16" fill="#00d4ff" opacity="0.5">&lt;</text>
+  <text x="47" y="42" font-family="monospace" font-size="16" fill="#ff6b35" opacity="0.5">/&gt;</text>
+</svg>
